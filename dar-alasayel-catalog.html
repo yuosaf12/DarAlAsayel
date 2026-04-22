@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دار الأصايل — أجهزة العطور الاحترافية</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --gold:#B8932A;
+  --gold-light:#D4AF50;
+  --gold-pale:#F5E9C8;
+  --cream:#FDFAF4;
+  --warm-white:#FFFEF9;
+  --text-dark:#1A1510;
+  --text-mid:#4A3E28;
+  --text-soft:#7A6A4A;
+  --border:#E8D9B0;
+  --bg-section:#F8F4EC;
+  --shadow: 0 4px 32px rgba(100,80,30,.12);
+}
+html{scroll-behavior:smooth}
+body{background:var(--warm-white);color:var(--text-dark);font-family:'Tajawal',sans-serif;overflow-x:hidden}
+
+/* ── TOP BAR ── */
+.topbar{
+  background:var(--gold);
+  color:#fff;
+  text-align:center;
+  padding:10px 20px;
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:1px;
+}
+.topbar a{color:#fff;text-decoration:none;font-weight:700}
+
+/* ── NAV ── */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,254,249,.97);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--border);
+  padding:0 24px;
+  display:flex;align-items:center;justify-content:space-between;
+  height:70px;
+}
+.nav-logo{font-family:'Amiri',serif;font-size:26px;font-weight:700;color:var(--gold)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:14px;font-weight:500;color:var(--text-mid);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{
+  background:var(--gold);color:#fff;
+  font-family:'Tajawal',sans-serif;font-size:13px;font-weight:700;
+  padding:10px 24px;border:none;cursor:pointer;border-radius:4px;
+  transition:background .2s;text-decoration:none;
+}
+.nav-cta:hover{background:#9A7A20}
+@media(max-width:700px){.nav-links{display:none}}
+
+/* ── HERO ── */
+.hero{
+  background:linear-gradient(135deg,#1A1510 0%,#2C2218 40%,#1A1510 100%);
+  padding:80px 24px 100px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 70% 60% at 50% 50%, rgba(184,147,42,.15) 0%, transparent 70%);
+}
+.hero-eyebrow{
+  display:inline-block;
+  border:1px solid rgba(212,175,80,.4);
+  color:var(--gold-light);
+  font-size:11px;letter-spacing:5px;
+  padding:6px 20px;text-transform:uppercase;
+  margin-bottom:28px;
+}
+.hero-title{
+  font-family:'Amiri',serif;
+  font-size:clamp(38px,8vw,72px);
+  line-height:1.15;
+  color:#fff;
+  margin-bottom:12px;
+}
+.hero-title span{color:var(--gold-light)}
+.hero-sub{
+  font-size:clamp(15px,2.5vw,20px);
+  font-weight:300;
+  color:rgba(255,255,255,.65);
+  margin-bottom:40px;
+  max-width:520px;
+  margin-left:auto;margin-right:auto;
+  line-height:1.9;
+}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-primary{
+  background:var(--gold);color:#fff;
+  font-family:'Tajawal',sans-serif;font-size:14px;font-weight:700;
+  padding:16px 40px;border:none;cursor:pointer;border-radius:4px;
+  transition:background .2s,transform .2s;text-decoration:none;display:inline-block;
+}
+.btn-primary:hover{background:#9A7A20;transform:translateY(-2px)}
+.btn-outline{
+  background:transparent;color:var(--gold-light);
+  font-family:'Tajawal',sans-serif;font-size:14px;font-weight:500;
+  padding:16px 36px;border:1.5px solid rgba(212,175,80,.5);cursor:pointer;border-radius:4px;
+  transition:border-color .2s,background .2s;text-decoration:none;display:inline-block;
+}
+.btn-outline:hover{border-color:var(--gold-light);background:rgba(212,175,80,.07)}
+.hero-stats{
+  display:flex;gap:0;justify-content:center;
+  margin-top:64px;
+  border-top:1px solid rgba(212,175,80,.15);
+  padding-top:48px;
+}
+.hstat{flex:1;max-width:180px;text-align:center;padding:0 20px;position:relative}
+.hstat+.hstat::before{content:'';position:absolute;right:0;top:15%;bottom:15%;width:1px;background:rgba(212,175,80,.15)}
+.hstat-n{font-family:'Amiri',serif;font-size:36px;font-weight:700;color:var(--gold-light)}
+.hstat-l{font-size:11px;font-weight:300;color:rgba(255,255,255,.45);margin-top:4px;letter-spacing:1px}
+
+/* ── SECTION BASE ── */
+.section{padding:80px 24px}
+.W{width:min(96vw,1100px);margin:0 auto}
+.section-tag{
+  display:inline-block;
+  background:rgba(184,147,42,.1);
+  border:1px solid var(--border);
+  color:var(--gold);
+  font-size:11px;letter-spacing:4px;
+  padding:5px 16px;text-transform:uppercase;
+  margin-bottom:16px;
+}
+.section-title{
+  font-family:'Amiri',serif;
+  font-size:clamp(26px,4.5vw,42px);
+  color:var(--text-dark);
+  line-height:1.3;
+  margin-bottom:12px;
+}
+.section-title span{color:var(--gold)}
+.section-body{
+  font-size:clamp(14px,1.8vw,16px);
+  font-weight:300;
+  line-height:2;
+  color:var(--text-soft);
+  max-width:560px;
+}
+.gold-rule{width:60px;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold-light));margin:20px 0;border-radius:2px}
+
+/* ── PRODUCTS ── */
+.products-intro{text-align:center;margin-bottom:60px}
+.products-intro .gold-rule{margin:20px auto}
+.products-intro .section-body{margin:0 auto}
+
+.products-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:24px;
+}
+.prod-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:8px;
+  overflow:hidden;
+  transition:box-shadow .3s,transform .3s;
+  position:relative;
+}
+.prod-card:hover{box-shadow:0 12px 48px rgba(100,80,30,.15);transform:translateY(-4px)}
+.prod-img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  background:var(--bg-section);
+  display:block;
+}
+.prod-img-placeholder{
+  width:100%;height:260px;
+  background:linear-gradient(135deg,#F5EED8,#EDE0B8);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Amiri',serif;font-size:48px;color:rgba(184,147,42,.3);
+}
+.prod-body{padding:24px}
+.prod-cat{font-size:10px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+.prod-name{font-family:'Amiri',serif;font-size:24px;color:var(--text-dark);margin-bottom:6px}
+.prod-desc{font-size:13px;font-weight:300;color:var(--text-soft);line-height:1.8;margin-bottom:16px}
+.prod-spec{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.spec-badge{
+  font-size:11px;font-weight:500;
+  padding:4px 12px;
+  background:var(--bg-section);
+  border:1px solid var(--border);
+  border-radius:20px;
+  color:var(--text-mid);
+}
+.prod-actions{display:flex;gap:10px;flex-wrap:wrap}
+.pa-buy{
+  flex:1;background:var(--gold);color:#fff;
+  font-family:'Tajawal',sans-serif;font-size:13px;font-weight:700;
+  padding:11px 0;border:none;cursor:pointer;border-radius:4px;
+  transition:background .2s;text-align:center;text-decoration:none;display:block;
+}
+.pa-buy:hover{background:#9A7A20}
+.pa-rent{
+  flex:1;background:transparent;color:var(--gold);
+  font-family:'Tajawal',sans-serif;font-size:13px;font-weight:500;
+  padding:11px 0;border:1.5px solid var(--gold);cursor:pointer;border-radius:4px;
+  transition:background .2s;text-align:center;text-decoration:none;display:block;
+}
+.pa-rent:hover{background:rgba(184,147,42,.07)}
+.prod-badge-new{
+  position:absolute;top:16px;right:16px;
+  background:var(--gold);color:#fff;
+  font-size:10px;letter-spacing:2px;font-weight:700;
+  padding:4px 12px;border-radius:2px;
+  text-transform:uppercase;
+}
+
+/* ── OILS ── */
+.oils-section{background:var(--bg-section)}
+.oils-split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+@media(max-width:700px){.oils-split{grid-template-columns:1fr}}
+.oil-img-wrap{
+  border-radius:8px;overflow:hidden;
+  box-shadow:0 8px 40px rgba(100,80,30,.15);
+}
+.oil-img-wrap img{width:100%;display:block;aspect-ratio:1;object-fit:cover}
+.oils-features{margin-top:32px;display:flex;flex-direction:column;gap:0}
+.of-row{
+  display:flex;gap:16px;align-items:flex-start;
+  padding:16px 0;
+  border-bottom:1px solid var(--border);
+}
+.of-row:last-child{border-bottom:none}
+.of-icon{
+  width:36px;height:36px;border-radius:50%;
+  background:rgba(184,147,42,.1);
+  border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;flex-shrink:0;
+}
+.of-text{}
+.of-title{font-size:14px;font-weight:700;color:var(--text-dark);margin-bottom:3px}
+.of-desc{font-size:13px;font-weight:300;color:var(--text-soft);line-height:1.7}
+
+/* ── HOW IT WORKS ── */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2px;margin-top:48px}
+.step{
+  background:#fff;
+  padding:36px 28px;
+  text-align:center;
+  border:1px solid var(--border);
+  position:relative;
+  transition:background .3s;
+}
+.step:hover{background:var(--bg-section)}
+.step-n{
+  font-family:'Amiri',serif;font-size:52px;font-weight:700;
+  color:rgba(184,147,42,.12);
+  line-height:1;
+  margin-bottom:8px;
+}
+.step-icon{font-size:28px;margin-bottom:12px}
+.step-title{font-size:15px;font-weight:700;color:var(--text-dark);margin-bottom:8px}
+.step-body{font-size:13px;font-weight:300;color:var(--text-soft);line-height:1.8}
+
+/* ── PRICING ── */
+.pricing-section{background:linear-gradient(135deg,#1A1510,#2C2218)}
+.pricing-section .section-title{color:#fff}
+.pricing-section .section-body{color:rgba(255,255,255,.55)}
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:48px}
+.price-card{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(212,175,80,.2);
+  border-radius:8px;
+  padding:36px 28px;
+  transition:background .3s,border-color .3s;
+  position:relative;
+}
+.price-card:hover{background:rgba(212,175,80,.06);border-color:rgba(212,175,80,.4)}
+.price-card.featured{
+  background:rgba(184,147,42,.12);
+  border-color:var(--gold-light);
+}
+.price-label{
+  position:absolute;top:-1px;left:50%;transform:translateX(-50%);
+  background:var(--gold);color:#fff;
+  font-size:10px;letter-spacing:2px;font-weight:700;
+  padding:4px 20px;border-radius:0 0 6px 6px;
+  text-transform:uppercase;white-space:nowrap;
+}
+.price-title{font-family:'Amiri',serif;font-size:26px;color:#fff;margin-bottom:6px}
+.price-subtitle{font-size:12px;font-weight:300;color:rgba(255,255,255,.4);margin-bottom:24px;letter-spacing:1px}
+.price-divider{height:1px;background:rgba(212,175,80,.15);margin:20px 0}
+.price-features{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:28px}
+.price-features li{display:flex;gap:10px;align-items:flex-start;font-size:13px;font-weight:300;color:rgba(255,255,255,.7)}
+.price-features li::before{content:'✓';color:var(--gold-light);font-weight:700;flex-shrink:0}
+.price-cta{
+  display:block;width:100%;
+  background:var(--gold);color:#fff;
+  font-family:'Tajawal',sans-serif;font-size:13px;font-weight:700;
+  padding:13px 0;border:none;cursor:pointer;border-radius:4px;
+  text-align:center;text-decoration:none;
+  transition:background .2s;
+}
+.price-cta:hover{background:#9A7A20}
+.price-card:not(.featured) .price-cta{
+  background:transparent;
+  border:1.5px solid rgba(212,175,80,.4);
+  color:var(--gold-light);
+}
+.price-card:not(.featured) .price-cta:hover{background:rgba(212,175,80,.1)}
+
+/* ── CLIENTS ── */
+.clients-section{background:var(--bg-section)}
+.clients-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:1px;
+  margin-top:48px;
+  border:1px solid var(--border);
+  border-radius:8px;
+  overflow:hidden;
+}
+.client-card{
+  background:#fff;
+  padding:28px 20px;
+  text-align:center;
+  transition:background .3s;
+  border:none;
+}
+.client-card:hover{background:var(--bg-section)}
+.client-icon{
+  width:44px;height:44px;border-radius:50%;
+  margin:0 auto 12px;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Amiri',serif;font-size:18px;font-weight:700;
+}
+.client-name{font-size:13px;font-weight:600;color:var(--text-dark);margin-bottom:2px}
+.client-sector{font-size:11px;font-weight:300;color:var(--text-soft)}
+
+/* ── TESTIMONIAL ── */
+.testimonial{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:48px 40px;
+  text-align:center;
+  max-width:640px;
+  margin:0 auto;
+  position:relative;
+}
+.t-mark{
+  font-family:'Amiri',serif;font-size:80px;
+  color:rgba(184,147,42,.15);
+  line-height:.5;
+  position:absolute;top:24px;right:28px;
+}
+.t-text{
+  font-family:'Amiri',serif;font-size:clamp(16px,2.5vw,21px);
+  line-height:1.9;
+  color:var(--text-dark);
+  font-style:italic;
+}
+.t-text em{color:var(--gold);font-style:normal;font-weight:700}
+.t-author{margin-top:20px;font-size:12px;letter-spacing:2px;color:var(--text-soft)}
+
+/* ── CONTACT CTA ── */
+.cta-section{
+  background:linear-gradient(135deg,var(--gold) 0%,#9A7A20 100%);
+  padding:80px 24px;
+  text-align:center;
+}
+.cta-section .section-tag{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.3);color:#fff}
+.cta-section .section-title{color:#fff}
+.cta-section .gold-rule{background:rgba(255,255,255,.4);margin-left:auto;margin-right:auto}
+.cta-body{font-size:16px;font-weight:300;color:rgba(255,255,255,.85);line-height:2;margin:0 auto 36px;max-width:480px}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.cta-white{
+  background:#fff;color:var(--gold);
+  font-family:'Tajawal',sans-serif;font-size:14px;font-weight:700;
+  padding:16px 40px;border:none;cursor:pointer;border-radius:4px;
+  text-decoration:none;display:inline-block;
+  transition:background .2s;
+}
+.cta-white:hover{background:var(--gold-pale)}
+.cta-outline-w{
+  background:transparent;color:#fff;
+  font-family:'Tajawal',sans-serif;font-size:14px;font-weight:500;
+  padding:15px 36px;border:2px solid rgba(255,255,255,.6);cursor:pointer;border-radius:4px;
+  text-decoration:none;display:inline-block;
+  transition:border-color .2s,background .2s;
+}
+.cta-outline-w:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.contact-row{display:flex;gap:24px;justify-content:center;flex-wrap:wrap}
+.contact-item{
+  background:rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:6px;
+  padding:12px 20px;
+  text-align:center;
+  min-width:140px;
+}
+.ci-label{font-size:10px;letter-spacing:2px;color:rgba(255,255,255,.7);margin-bottom:4px;text-transform:uppercase}
+.ci-val{font-size:14px;font-weight:700;color:#fff;direction:ltr;text-align:center}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--text-dark);
+  color:rgba(255,255,255,.35);
+  text-align:center;
+  padding:28px 20px;
+  font-size:12px;letter-spacing:1px;
+}
+footer span{color:var(--gold-light);opacity:.6}
+
+/* ── ANIMATIONS ── */
+.fade-up{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.fade-up.visible{opacity:1;transform:none}
+.delay-1{transition-delay:.1s}
+.delay-2{transition-delay:.2s}
+.delay-3{transition-delay:.3s}
+.delay-4{transition-delay:.4s}
+
+/* ── UTILITIES ── */
+.text-center{text-align:center}
+.mt-4{margin-top:16px}
+.mt-8{margin-top:32px}
+.mb-8{margin-bottom:32px}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  📞 للاستشارة المجانية: <a href="tel:+96877073274">+968 77073274</a> &nbsp;·&nbsp; تجربة مجانية بدون التزام
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">دار الأصايل</div>
+  <ul class="nav-links">
+    <li><a href="#products">الأجهزة</a></li>
+    <li><a href="#oils">الزيوت</a></li>
+    <li><a href="#pricing">الأسعار</a></li>
+    <li><a href="#clients">عملاؤنا</a></li>
+  </ul>
+  <a href="https://wa.me/96877073274" class="nav-cta">تواصل واتساب</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div style="position:relative;z-index:2">
+    <div class="hero-eyebrow">DEO GROUP · FRESH AIR TECHNOLOGY</div>
+    <h1 class="hero-title">
+      هوية عطرية<br><span>تُميّز مكانك</span>
+    </h1>
+    <p class="hero-sub">
+      أجهزة تعطير احترافية وزيوت فرنسية أصيلة<br>
+      للفنادق والمجالس والعيادات والمطاعم والمراكز التجارية
+    </p>
+    <div class="hero-btns">
+      <a href="#pricing" class="btn-primary">استكشف الأسعار</a>
+      <a href="https://wa.me/96877073274" class="btn-outline">تجربة مجانية</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat">
+        <div class="hstat-n">+٥٠</div>
+        <div class="hstat-l">عميل راضٍ</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-n">٣٦٥</div>
+        <div class="hstat-l">يوم خدمة</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-n">١٠٠%</div>
+        <div class="hstat-l">زيوت فرنسية</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+  <div class="W">
+    <div class="products-intro fade-up">
+      <div class="section-tag">أجهزتنا</div>
+      <h2 class="section-title">اختر الجهاز <span>المناسب لمكانك</span></h2>
+      <div class="gold-rule"></div>
+      <p class="section-body">
+        كل جهاز صُمِّم لمساحة معينة — من الغرفة الصغيرة حتى الردهات الكبيرة. تحكم كامل في الكثافة والتوقيت.
+      </p>
+    </div>
+
+    <div class="products-grid">
+
+      <!-- D3000 -->
+      <div class="prod-card fade-up delay-1">
+        <div class="prod-badge-new">الأكثر مبيعاً</div>
+        <img src="1000349732.jpg" alt="D3000 Fresh Kiv Tower" class="prod-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="prod-img-placeholder" style="display:none">D3</div>
+        <div class="prod-body">
+          <div class="prod-cat">جهاز برجي · Fresh Kiv</div>
+          <div class="prod-name">D3000</div>
+          <p class="prod-desc">الحل الأمثل للمجالس الكبيرة والفنادق والردهات. تصميم فاخر بلون ذهبي أو فضي.</p>
+          <div class="prod-spec">
+            <span class="spec-badge">حتى ٣٠٠٠ م²</span>
+            <span class="spec-badge">تحكم ذكي</span>
+            <span class="spec-badge">ضجيج صفري</span>
+          </div>
+          <div class="prod-actions">
+            <a href="https://wa.me/96877073274?text=أريد شراء جهاز D3000" class="pa-buy">شراء</a>
+            <a href="https://wa.me/96877073274?text=أريد استئجار جهاز D3000" class="pa-rent">استئجار شهري</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- D2000 Wall -->
+      <div class="prod-card fade-up delay-2">
+        <img src="1000349731.jpg" alt="D2000 Wall Mount" class="prod-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="prod-img-placeholder" style="display:none">D2</div>
+        <div class="prod-body">
+          <div class="prod-cat">جهاز جداري · Wall Mount</div>
+          <div class="prod-name">D2000</div>
+          <p class="prod-desc">يُثبَّت على الجدار بأناقة — مثالي للعيادات والمكاتب والمحلات التجارية.</p>
+          <div class="prod-spec">
+            <span class="spec-badge">حتى ١٠٠٠ م²</span>
+            <span class="spec-badge">أبيض أو أسود</span>
+            <span class="spec-badge">سهل التركيب</span>
+          </div>
+          <div class="prod-actions">
+            <a href="https://wa.me/96877073274?text=أريد شراء جهاز D2000" class="pa-buy">شراء</a>
+            <a href="https://wa.me/96877073274?text=أريد استئجار جهاز D2000" class="pa-rent">استئجار شهري</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- D800 Professional -->
+      <div class="prod-card fade-up delay-3">
+        <img src="1000349730.jpg" alt="D800 Pro" class="prod-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="prod-img-placeholder" style="display:none">D8</div>
+        <div class="prod-body">
+          <div class="prod-cat">جهاز احترافي · Pro Series</div>
+          <div class="prod-name">D800 Pro</div>
+          <p class="prod-desc">جهاز متكامل للأماكن العامة مزود بقفل أمان. يناسب المولات والفنادق والمطاعم.</p>
+          <div class="prod-spec">
+            <span class="spec-badge">حتى ٨٠٠ م²</span>
+            <span class="spec-badge">قفل أمان</span>
+            <span class="spec-badge">تحكم متقدم</span>
+          </div>
+          <div class="prod-actions">
+            <a href="https://wa.me/96877073274?text=أريد شراء جهاز D800 Pro" class="pa-buy">شراء</a>
+            <a href="https://wa.me/96877073274?text=أريد استئجار جهاز D800 Pro" class="pa-rent">استئجار شهري</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- A0080 Compact -->
+      <div class="prod-card fade-up delay-4">
+        <img src="1000349729.jpg" alt="A0080 Compact" class="prod-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="prod-img-placeholder" style="display:none">A8</div>
+        <div class="prod-body">
+          <div class="prod-cat">جهاز مدمج · Compact</div>
+          <div class="prod-name">A0080</div>
+          <p class="prod-desc">الحل الاقتصادي للمساحات الصغيرة — المكاتب والغرف والحمامات والممرات.</p>
+          <div class="prod-spec">
+            <span class="spec-badge">حتى ٨٠ م²</span>
+            <span class="spec-badge">بطارية</span>
+            <span class="spec-badge">الأسهل تركيباً</span>
+          </div>
+          <div class="prod-actions">
+            <a href="https://wa.me/96877073274?text=أريد شراء جهاز A0080" class="pa-buy">شراء</a>
+            <a href="https://wa.me/96877073274?text=أريد استئجار جهاز A0080" class="pa-rent">استئجار شهري</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- OILS -->
+<section class="section oils-section" id="oils">
+  <div class="W">
+    <div class="oils-split">
+      <div class="fade-up">
+        <div class="section-tag">زيوت العطور</div>
+        <h2 class="section-title">زيوت فرنسية <span>أصيلة</span></h2>
+        <div class="gold-rule"></div>
+        <p class="section-body">
+          نستورد زيوت العطور مباشرة من فرنسا — مصدر العطور العالمي الأول. تركيبات حصرية لا تجدها في السوق المحلي.
+        </p>
+        <div class="oils-features">
+          <div class="of-row">
+            <div class="of-icon">🇫🇷</div>
+            <div class="of-text">
+              <div class="of-title">مستورد مباشرة من فرنسا</div>
+              <div class="of-desc">ضمان الجودة والأصالة — بدون وسيط</div>
+            </div>
+          </div>
+          <div class="of-row">
+            <div class="of-icon">🎨</div>
+            <div class="of-text">
+              <div class="of-title">تركيبات مخصصة لك</div>
+              <div class="of-desc">نصمم لك هوية عطرية فريدة تعكس شخصية مكانك وعلامتك التجارية</div>
+            </div>
+          </div>
+          <div class="of-row">
+            <div class="of-icon">🌿</div>
+            <div class="of-text">
+              <div class="of-title">آمن ومعتمد</div>
+              <div class="of-desc">خالٍ من المواد الضارة، آمن للاستخدام اليومي مع الأطفال وكبار السن</div>
+            </div>
+          </div>
+          <div class="of-row">
+            <div class="of-icon">📦</div>
+            <div class="of-text">
+              <div class="of-title">Aroma Oil 500ml</div>
+              <div class="of-desc">يكفي لأشهر عديدة — متوفر بعبوات مختلفة تناسب جميع الأجهزة</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up delay-2">
+        <div class="oil-img-wrap">
+          <img src="1000349136.jpg" alt="Aroma Oil 500ML Deogroup" style="width:100%;display:block;aspect-ratio:1;object-fit:cover">
+        </div>
+        <div style="margin-top:20px;background:#fff;border:1px solid var(--border);border-radius:8px;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+          <div>
+            <div style="font-size:12px;color:var(--text-soft);margin-bottom:4px">زيت عطر ٥٠٠ مل</div>
+            <div style="font-family:'Amiri',serif;font-size:20px;color:var(--text-dark)">Aroma Oil 500ML</div>
+          </div>
+          <div style="text-align:left">
+            <div style="font-size:22px;font-weight:700;color:var(--gold)">50$</div>
+            <div style="font-size:11px;color:var(--text-soft)">للعبوة الواحدة</div>
+          </div>
+        </div>
+        <a href="https://wa.me/96877073274?text=أريد الاستفسار عن الزيوت" class="btn-primary" style="display:block;text-align:center;margin-top:12px">استفسر عن الزيوت</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" style="background:#fff">
+  <div class="W">
+    <div class="text-center fade-up mb-8">
+      <div class="section-tag">كيف نعمل</div>
+      <h2 class="section-title">٤ خطوات <span>وانتهينا</span></h2>
+      <div class="gold-rule" style="margin:16px auto"></div>
+    </div>
+    <div class="steps">
+      <div class="step fade-up delay-1">
+        <div class="step-n">١</div>
+        <div class="step-icon">📞</div>
+        <div class="step-title">تواصل معنا</div>
+        <div class="step-body">واتساب أو اتصال — نرد خلال دقائق ونسمع احتياجاتك</div>
+      </div>
+      <div class="step fade-up delay-2">
+        <div class="step-n">٢</div>
+        <div class="step-icon">🏠</div>
+        <div class="step-title">نزيارتك مجاناً</div>
+        <div class="step-body">نأتي إلى موقعك، نقيس المساحة، ونقترح الحل الأنسب</div>
+      </div>
+      <div class="step fade-up delay-3">
+        <div class="step-n">٣</div>
+        <div class="step-icon">⚙️</div>
+        <div class="step-title">تركيب احترافي</div>
+        <div class="step-body">فريقنا يركّب الجهاز ويضبط العطر المناسب لمكانك</div>
+      </div>
+      <div class="step fade-up delay-4">
+        <div class="step-n">٤</div>
+        <div class="step-icon">✨</div>
+        <div class="step-title">استمتع وتابع</div>
+        <div class="step-body">نتولى الصيانة وإعادة التعبئة — أنت لا تتعب بشيء</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section pricing-section" id="pricing">
+  <div class="W">
+    <div class="text-center fade-up">
+      <div class="section-tag" style="color:var(--gold-light)">خيارات التملك</div>
+      <h2 class="section-title">اشتري أو <span style="color:var(--gold-light)">استأجر</span></h2>
+      <div class="gold-rule" style="background:rgba(212,175,80,.4);margin:16px auto"></div>
+      <p class="section-body" style="margin:0 auto 0">حرية كاملة في الاختيار — ما يناسبك نحن نوفره</p>
+    </div>
+    <div class="pricing-grid">
+
+      <div class="price-card fade-up delay-1">
+        <div class="price-title">شراء الجهاز</div>
+        <div class="price-subtitle">ملكية دائمة · دفعة واحدة</div>
+        <div class="price-divider"></div>
+        <ul class="price-features">
+          <li>الجهاز ملكك إلى الأبد</li>
+          <li>ضمان سنة كاملة</li>
+          <li>تركيب ومعايرة مجاني</li>
+          <li>دعم فني مستمر</li>
+          <li>الزيوت تُشترى بشكل منفصل</li>
+        </ul>
+        <a href="https://wa.me/96877073274?text=أريد شراء جهاز - أحتاج تفاصيل الأسعار" class="price-cta">استفسر عن الأسعار</a>
+      </div>
+
+      <div class="price-card featured fade-up delay-2">
+        <div class="price-label">الأوفر للأعمال</div>
+        <div class="price-title">اشتراك شهري</div>
+        <div class="price-subtitle">جهاز + زيوت + صيانة</div>
+        <div class="price-divider"></div>
+        <ul class="price-features">
+          <li>الجهاز مجاني — لا تدفع مقدماً</li>
+          <li>زيوت فرنسية مشمولة في الاشتراك</li>
+          <li>صيانة وإصلاح على حسابنا</li>
+          <li>إعادة تعبئة دورية</li>
+          <li>تغيير العطر متى أردت</li>
+          <li>لا التزام — يمكن الإلغاء</li>
+        </ul>
+        <a href="https://wa.me/96877073274?text=أريد الاشتراك الشهري - أحتاج تفاصيل" class="price-cta">ابدأ الاشتراك</a>
+      </div>
+
+      <div class="price-card fade-up delay-3">
+        <div class="price-title">جرّب مجاناً</div>
+        <div class="price-subtitle">بدون أي التزام</div>
+        <div class="price-divider"></div>
+        <ul class="price-features">
+          <li>نركّب الجهاز في مكانك</li>
+          <li>تجرب العطر بنفسك</li>
+          <li>أسبوع كامل مجاناً</li>
+          <li>لا توقيع ولا دفع</li>
+          <li>إذا أعجبك تكمل، إذا لا نسحب الجهاز</li>
+        </ul>
+        <a href="https://wa.me/96877073274?text=أريد التجربة المجانية" class="price-cta">احجز تجربتك</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="section clients-section" id="clients">
+  <div class="W">
+    <div class="text-center fade-up mb-8">
+      <div class="section-tag">عملاؤنا</div>
+      <h2 class="section-title">أسماء كبيرة <span>وثقت بنا</span></h2>
+      <div class="gold-rule" style="margin:16px auto"></div>
+    </div>
+    <div class="clients-grid fade-up delay-1">
+      <div class="client-card">
+        <div class="client-icon" style="background:rgba(30,60,255,.1);color:#5060EE;border:1px solid rgba(30,60,255,.2);font-weight:700">عم</div>
+        <div class="client-name">عُمانتل</div>
+        <div class="client-sector">اتصالات · تقنية</div>
+      </div>
+      <div class="client-card">
+        <div class="client-icon" style="background:rgba(200,168,75,.1);color:var(--gold);border:1px solid var(--border);font-weight:700">B</div>
+        <div class="client-name">مركز بيلا الطبي</div>
+        <div class="client-sector">طب متخصص</div>
+      </div>
+      <div class="client-card">
+        <div class="client-icon" style="background:rgba(160,120,40,.1);color:#C09030;border:1px solid rgba(160,120,40,.2);font-weight:700">قص</div>
+        <div class="client-name">قصر النخيل</div>
+        <div class="client-sector">أفراح · مؤتمرات</div>
+      </div>
+      <div class="client-card">
+        <div class="client-icon" style="background:rgba(200,168,75,.08);color:var(--gold);border:1px solid var(--border);font-weight:700">آ</div>
+        <div class="client-name">عيادات آراك</div>
+        <div class="client-sector">الخوض · بوشر</div>
+      </div>
+      <div class="client-card">
+        <div class="client-icon" style="background:rgba(0,160,200,.08);color:#30A8C0;border:1px solid rgba(0,160,200,.2);font-weight:700">و</div>
+        <div class="client-name">حضانة واحة مسقط</div>
+        <div class="client-sector">تعليم · رعاية</div>
+      </div>
+      <div class="client-card">
+        <div class="client-icon" style="background:rgba(30,80,180,.08);color:#5080D8;border:1px solid rgba(30,80,180,.2);font-weight:700">ع</div>
+        <div class="client-name">مطعم عيال الفريج</div>
+        <div class="client-sector">مطاعم · ضيافة</div>
+      </div>
+    </div>
+
+    <!-- TESTIMONIAL -->
+    <div style="margin-top:48px">
+      <div class="testimonial fade-up delay-2">
+        <div class="t-mark">"</div>
+        <p class="t-text">
+          منذ بنينا هويتنا العطرية مع <em>دار الأصايل</em>،<br>
+          صار كل من يدخل مكاننا يتوقف…<br>
+          يبتسم… ويسأل عن <em>اسم العطر</em>.
+        </p>
+        <div class="t-author">— عميل في قطاع الضيافة الفاخرة · مسقط ٢٠٢٥</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <div class="W" style="position:relative;z-index:2">
+    <div class="section-tag fade-up">ابدأ اليوم</div>
+    <h2 class="section-title fade-up delay-1">هويتك العطرية<br>تبدأ بمكالمة</h2>
+    <div class="gold-rule fade-up delay-2" style="background:rgba(255,255,255,.5)"></div>
+    <p class="cta-body fade-up delay-3">
+      استشارة مجانية · تجربة بدون التزام<br>
+      زيوت فرنسية أصيلة · خدمة مستدامة ٣٦٥ يوم
+    </p>
+    <div class="cta-btns fade-up delay-4">
+      <a href="https://wa.me/96877073274" class="cta-white">تواصل واتساب</a>
+      <a href="https://wa.me/96877073274?text=أريد التجربة المجانية" class="cta-outline-w">جرّب مجاناً</a>
+    </div>
+    <div class="contact-row fade-up delay-4">
+      <div class="contact-item">
+        <div class="ci-label">واتساب</div>
+        <div class="ci-val">+968 77073274</div>
+      </div>
+      <div class="contact-item">
+        <div class="ci-label">هاتف</div>
+        <div class="ci-val">+968 92696546</div>
+      </div>
+      <div class="contact-item">
+        <div class="ci-label">الموقع</div>
+        <div class="ci-val">daralasayel.com</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  ✦ &nbsp; <span>شركة دار الأصايل للتصميم الداخلي والاستثمار والمقاولات</span> &nbsp; · &nbsp; مسقط، سلطنة عُمان &nbsp; · &nbsp; ٢٠٢٥ &nbsp; ✦
+</footer>
+
+<script>
+// Scroll reveal
+const els = document.querySelectorAll('.fade-up');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+  });
+}, {threshold: 0.12});
+els.forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
